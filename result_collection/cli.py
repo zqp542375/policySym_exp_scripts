@@ -1,11 +1,11 @@
 import argparse
 
-from result_collection.result_data_extraction.result_for_24_exp_sGuard import \
-    obtain_results_for_24_exp_sGuard
-from result_collection.result_data_extraction.result_for_24_exp_tie_breaking_rules import \
-    obtain_results_for_24_exp_tie_breaking_rules
-from result_collection.result_data_extraction.result_for_24_impact_of_depth_limit_in_phase1 import \
-    obtain_results_for_24_impact_of_depth_limit_in_phase1
+from result_collection.result_data_extraction.result_for_25_exp_sGuard import \
+    obtain_results_for_25_exp_sGuard
+from result_collection.result_data_extraction.result_for_25_exp_tie_breaking_rules import \
+    obtain_results_for_25_exp_tie_breaking_rules
+from result_collection.result_data_extraction.result_for_25_impact_of_depth_limit_in_phase1 import \
+    obtain_results_for_25_impact_of_depth_limit_in_phase1
 from result_collection.result_data_extraction.result_for_case_studies import \
     obtain_results_for_case_studies
 
@@ -13,7 +13,7 @@ from result_collection.result_data_extraction.result_for_case_studies import \
 def main():
     parser = argparse.ArgumentParser(description='Description of your program')
     # Add options
-    parser.add_argument('--experiment', type=str, default='24_exp_sGuard',
+    parser.add_argument('--experiment', type=str, default='25_exp_sGuard',
                         help='the name of the experiment')
     # parser.add_argument('--option3', choices=['A', 'B', 'C'],
     #                     help='Description of option 3')
@@ -32,12 +32,12 @@ def main():
     # print('timeout:', args.timeout)
     # print('execution-times:', args.execution_times)
 
-    if args.experiment in ['24_exp_sGuard']:
-        obtain_results_for_24_exp_sGuard(args=args)
-    elif args.experiment in ['24_impact_of_depth_limit_in_phase1']:
+    if args.experiment in ['25_exp_sGuard']:
+        obtain_results_for_25_exp_sGuard(args=args)
+    elif args.experiment in ['25_impact_of_depth_limit_in_phase1']:
         obtain_results_for_24_impact_of_depth_limit_in_phase1(args=args)
-    elif args.experiment in ['24_exp_tie_breaking_rules']:
-        obtain_results_for_24_exp_tie_breaking_rules(args=args)
+    elif args.experiment in ['25_exp_tie_breaking_rules']:
+        obtain_results_for_25_exp_tie_breaking_rules(args=args)
     elif args.experiment in ['case_studies']:
         obtain_results_for_case_studies(args=args)
     else:
