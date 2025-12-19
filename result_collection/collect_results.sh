@@ -10,7 +10,7 @@ export PYTHONPATH=${root_dir}result_collection/:$PYTHONPATH
 
 #python3 ${root_dir}result_collection/cli.py --experiment case_studies
 #python3 ${root_dir}result_collection/cli.py --experiment 24_exp_sGuard
-python3 ${root_dir}result_collection/cli.py --experiment 24_impact_of_depth_limit_in_phase1
+python3 ${root_dir}result_collection/cli.py --experiment 25_impact_of_depth_limit_in_phase1
 
 
 
