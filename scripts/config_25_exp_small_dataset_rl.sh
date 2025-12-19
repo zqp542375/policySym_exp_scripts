@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# experiment:24_exp_small_dataset_rl
+# experiment:25_exp_small_dataset_rl
 
 dataset_name_exp_small_dataset="small_dataset"
 contract_info_csv_name="small_dataset_test_contracts"
