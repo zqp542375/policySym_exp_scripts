@@ -1,9 +1,9 @@
 #!/bin/bash
-# experiment:24_exp_sGuard
+# experiment:25_exp_sGuard
 exp_name="24_exp_small_dataset_rl"
 
 source ./scripts/config_global.sh
-source ./scripts/config_24_exp_small_dataset_rl.sh
+source ./scripts/config_25_exp_small_dataset_rl.sh
 
 
 dataset_name=${dataset_name_exp_small_dataset}
