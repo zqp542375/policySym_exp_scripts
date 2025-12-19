@@ -19,7 +19,7 @@ The experiments are set up in a containerized environment. This repository provi
     1, Prepare for Docker images
     2, Compile Contracts 
     3, Launch Experiments
-    4, Collect Results
+
 
 ### Experiment Preparation
 Clone this repository:
@@ -45,14 +45,11 @@ In our experiments, **batch_size** is set to 30 (each container has 4 cpus).
 ./scripts/compile_contracts.sh
 ```
 
-#### Step 3: Launch Experiments for RQ3
+#### Step 3: Launch Experiments 
 Run the experiment scripts below and check results in the directory: your_project_root/results/
 ```shell
-# run experiments for RQ3
-./scripts/launch_24_exp_sGuard_rl.sh
+./scripts/launch_25_exp_sGuard_rl.sh
 
 
 ```
 
-#### Step 4: Collect Results
-Set your project root directory to the **base_dir** parameter in your_project_root/result_collection/**config.py**.
