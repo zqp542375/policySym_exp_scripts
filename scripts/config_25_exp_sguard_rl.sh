@@ -1,5 +1,5 @@
 #!/bin/bash
-# experiment:24_exp_sGuard_rl
+# experiment:25_exp_sGuard_rl
 
 dataset_name_exp_sGuard="sGuard_selected"
 contract_info_csv_name_prefix="sGuard_contracts_contrarct_info"
