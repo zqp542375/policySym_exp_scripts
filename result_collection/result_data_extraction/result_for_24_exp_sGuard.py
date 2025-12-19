@@ -1,11 +1,11 @@
 """
-collect results for the experiment: 24_exp_sGuard
+collect results for the experiment: 25_exp_sGuard
 dataset name: sGuard_dataset_in_groups (the sGuard dataset organized in groups for container-based environment setup
 
 """
 import pandas as pd
 
-from result_collection.config import base_dir,parameters_for_24_exp_sGuard
+from result_collection.config import base_dir,parameters_for_25_exp_sGuard
 from result_collection.result_data_extraction.csv_file_handle import \
     combine_multiple_iteration_results_of_the_same_tool, \
     combine_multiple_csv_files
@@ -14,8 +14,8 @@ from result_collection.result_data_extraction.extraction import \
 from result_collection.result_data_extraction.utils import find_all_files
 
 root_dir=base_dir
-experiment_name="24_exp_sGuard"
-exp_parameters=parameters_for_24_exp_sGuard
+experiment_name="25_exp_sGuard"
+exp_parameters=parameters_for_25_exp_sGuard
 p1_DL=1
 
 
