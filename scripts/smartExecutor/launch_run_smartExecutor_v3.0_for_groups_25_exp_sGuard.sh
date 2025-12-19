@@ -1,10 +1,10 @@
 #!/bin/bash
 
-# experiment:24_exp_sGuard_rl
-exp_name="24_exp_sGuard_rl"
+# experiment:25_exp_sGuard_rl
+exp_name="25_exp_sGuard_rl"
 
 source ./scripts/config_global.sh
-source ./scripts/config_24_exp_sguard_rl.sh
+source ./scripts/config_25_exp_sguard_rl.sh
 
 
 dataset_name=${dataset_name_exp_sGuard}
