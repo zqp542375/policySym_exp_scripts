@@ -1,0 +1,31 @@
+{
+  "train_seconds": 1.2221290329998737,
+  "train_steps": 16384,
+  "train_completed_episodes": 2406,
+  "train_total_reward": 13553.400000000622,
+  "expert_labels": 16384,
+  "expert_accepts": 5168,
+  "last_loss": 0.26738229393959045,
+  "train_oracle": 8011,
+  "train_graph": 3696,
+  "train_random": 3940,
+  "train_forced": 550,
+  "train_fallback": 203,
+  "evaluation_seconds": 0.22359503999996377,
+  "split": "group",
+  "config": {
+    "name": "BC-50",
+    "method": "bc",
+    "graph": 0.5,
+    "oracle": 0.5,
+    "penalty": 0.5,
+    "strict": false,
+    "force": true
+  },
+  "seed": 22,
+  "train_contracts": 22,
+  "test_contracts": 6,
+  "test_targets": 15,
+  "episodes_per_target": 20,
+  "train_updates": 16
+}

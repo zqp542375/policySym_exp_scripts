@@ -1,0 +1,230 @@
+{
+  "source_commit": "15ee624e9335f49b1aa8b0be4296a8c23c418d53",
+  "source_blob": "828c404565bda812b9e536b36eb90d327b205beb",
+  "snapshot_sha256": "efbac66e1fb0015eedf6e10305f7569a260f485c207fb78119359e0b87efe20c",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "updates": 64,
+  "rollout": 64,
+  "n_env": 16,
+  "epochs": 4,
+  "batch": 64,
+  "episodes": 20,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "torch": "2.10.0+cpu",
+  "device": "CPU",
+  "workers": 4,
+  "graph_kind": "augmented",
+  "configs": [
+    {
+      "name": "PPO-50",
+      "method": "ppo",
+      "graph": 0.5,
+      "oracle": 0.5,
+      "penalty": 0.5,
+      "strict": false,
+      "force": true
+    },
+    {
+      "name": "BC-50",
+      "method": "bc",
+      "graph": 0.5,
+      "oracle": 0.5,
+      "penalty": 0.5,
+      "strict": false,
+      "force": true
+    },
+    {
+      "name": "Random-50",
+      "method": "random",
+      "graph": 0.5,
+      "oracle": 0.5,
+      "penalty": 0.5,
+      "strict": false,
+      "force": true
+    },
+    {
+      "name": "AcceptAll-50",
+      "method": "all",
+      "graph": 0.5,
+      "oracle": 0.5,
+      "penalty": 0.5,
+      "strict": false,
+      "force": true
+    },
+    {
+      "name": "GraphRule-50",
+      "method": "rule",
+      "graph": 0.5,
+      "oracle": 0.5,
+      "penalty": 0.5,
+      "strict": false,
+      "force": true
+    },
+    {
+      "name": "PPO-0",
+      "method": "ppo",
+      "graph": 0,
+      "oracle": 0.5,
+      "penalty": 0.5,
+      "strict": false,
+      "force": true
+    },
+    {
+      "name": "PPO-25",
+      "method": "ppo",
+      "graph": 0.25,
+      "oracle": 0.5,
+      "penalty": 0.5,
+      "strict": false,
+      "force": true
+    },
+    {
+      "name": "PPO-75",
+      "method": "ppo",
+      "graph": 0.75,
+      "oracle": 0.5,
+      "penalty": 0.5,
+      "strict": false,
+      "force": true
+    },
+    {
+      "name": "PPO-100",
+      "method": "ppo",
+      "graph": 1,
+      "oracle": 0.5,
+      "penalty": 0.5,
+      "strict": false,
+      "force": true
+    },
+    {
+      "name": "PPO-no-length",
+      "method": "ppo",
+      "graph": 0.5,
+      "oracle": 0.5,
+      "penalty": 0,
+      "strict": false,
+      "force": true
+    },
+    {
+      "name": "PPO-no-oracle-proposal",
+      "method": "ppo",
+      "graph": 0.5,
+      "oracle": 0,
+      "penalty": 0.5,
+      "strict": false,
+      "force": true
+    },
+    {
+      "name": "PPO-graph-only",
+      "method": "ppo",
+      "graph": 1,
+      "oracle": 0,
+      "penalty": 0.5,
+      "strict": true,
+      "force": true
+    },
+    {
+      "name": "PPO-random-only",
+      "method": "ppo",
+      "graph": 0,
+      "oracle": 0,
+      "penalty": 0.5,
+      "strict": false,
+      "force": true
+    },
+    {
+      "name": "PPO-no-force",
+      "method": "ppo",
+      "graph": 0.5,
+      "oracle": 0.5,
+      "penalty": 0.5,
+      "strict": false,
+      "force": false
+    }
+  ],
+  "splits": {
+    "public": {
+      "train": [
+        "HoloToken.solHoloToken",
+        "HoloToken_test_03.solHoloToken_test_03",
+        "Crowdsale.solCrowdsale",
+        "0x2f47f03b03946b1fe11d841744217db881d4f531.solBulkSender",
+        "0x89f9749ce943281b8c65fec7f15e126f8cf4edb1.solDepositGame",
+        "0xa143fd004b3c26f8faedeb9224ec03585e63d041.solDharmaSpreadRegistryPrototypeStaging",
+        "0xce4763c7fa2e1238a398c0b07a9abf6472531d51.solBHT",
+        "0xd75b02dc969182fd9a8cbc4f12f3502c61802747.solEtherBoxLevels",
+        "0x4b205ad9e4a2669cf9428c1a5f72ca17976f0167.solMonetaGiftBox",
+        "0x60accbD43E9aAd281c1CDe56D3F5ed697B948b22.solsproof",
+        "0xed39480b5bcd7c123f374b3b37366f60bc5d50e1.solTimelockGovernance",
+        "0xc0ea83113038987d974fe667831a36e442e661e7.solLibfxToken",
+        "0xad638296f8348a9d72d5fbecd7b7d941d2889083.solEternalStorage",
+        "0x8382ADf670cb280F2f318bC2446be3860758aEF4.solGramChain",
+        "0x3422ac57f4ca097806fa234e44ec0a781b78bbdb.solYFVReferral",
+        "0x46d52bace05457929e1cd84c9efcee0d2156555b.solSimpleWriteAccessController",
+        "0x7C6664bd7957eD63f8fbF635101A186741Ef14D4.solAdministratorMinter",
+        "0xbb86cd4c05c321015078433863fd203a61560fcb.solGruppa_Istoricheskiy_Roman",
+        "Crowdsale_rlf.solCrowdsale",
+        "0x316Fe7d9610F56Aff59B8Db695dF625581Eb3B4A.solCYT"
+      ],
+      "test": [
+        "HoloToken_test_01.solHoloToken_test_01",
+        "HoloToken_test_02.solHoloToken_test_02",
+        "Crowdsale_01.solCrowdsale",
+        "0xdb25ff2868cbc48856e44a2ae8e2f2b62f1f3b84.solBulkSender",
+        "0xe4ea2d60783fc54c3595bda39ac1ab6556723d38.solBHE",
+        "0x87c48b167bb02cc88487ce6dc12f5e56cd49676a.solTimelockGovernance",
+        "0x00111feeb7ee43e262ff38aaf912b72ea668edc3.solRipgaleToken",
+        "0x283d2d5fa7ec80f00bfeeb370e1b8cbf7caba614.solYAMToken"
+      ],
+      "train_targets": 41,
+      "test_targets": 15,
+      "train_groups": 20,
+      "test_groups": 6,
+      "overlap_groups": 5
+    },
+    "group": {
+      "train": [
+        "HoloToken.solHoloToken",
+        "0x2f47f03b03946b1fe11d841744217db881d4f531.solBulkSender",
+        "0x89f9749ce943281b8c65fec7f15e126f8cf4edb1.solDepositGame",
+        "0xa143fd004b3c26f8faedeb9224ec03585e63d041.solDharmaSpreadRegistryPrototypeStaging",
+        "0xce4763c7fa2e1238a398c0b07a9abf6472531d51.solBHT",
+        "0xd75b02dc969182fd9a8cbc4f12f3502c61802747.solEtherBoxLevels",
+        "0x4b205ad9e4a2669cf9428c1a5f72ca17976f0167.solMonetaGiftBox",
+        "0x60accbD43E9aAd281c1CDe56D3F5ed697B948b22.solsproof",
+        "0xed39480b5bcd7c123f374b3b37366f60bc5d50e1.solTimelockGovernance",
+        "0xc0ea83113038987d974fe667831a36e442e661e7.solLibfxToken",
+        "0xad638296f8348a9d72d5fbecd7b7d941d2889083.solEternalStorage",
+        "0x8382ADf670cb280F2f318bC2446be3860758aEF4.solGramChain",
+        "0x7C6664bd7957eD63f8fbF635101A186741Ef14D4.solAdministratorMinter",
+        "0xbb86cd4c05c321015078433863fd203a61560fcb.solGruppa_Istoricheskiy_Roman",
+        "0x316Fe7d9610F56Aff59B8Db695dF625581Eb3B4A.solCYT",
+        "HoloToken_test_01.solHoloToken_test_01",
+        "HoloToken_test_02.solHoloToken_test_02",
+        "0xdb25ff2868cbc48856e44a2ae8e2f2b62f1f3b84.solBulkSender",
+        "0xe4ea2d60783fc54c3595bda39ac1ab6556723d38.solBHE",
+        "0x87c48b167bb02cc88487ce6dc12f5e56cd49676a.solTimelockGovernance",
+        "0x00111feeb7ee43e262ff38aaf912b72ea668edc3.solRipgaleToken",
+        "0x283d2d5fa7ec80f00bfeeb370e1b8cbf7caba614.solYAMToken"
+      ],
+      "test": [
+        "HoloToken_test_03.solHoloToken_test_03",
+        "Crowdsale.solCrowdsale",
+        "0x3422ac57f4ca097806fa234e44ec0a781b78bbdb.solYFVReferral",
+        "0x46d52bace05457929e1cd84c9efcee0d2156555b.solSimpleWriteAccessController",
+        "Crowdsale_rlf.solCrowdsale",
+        "Crowdsale_01.solCrowdsale"
+      ],
+      "train_targets": 41,
+      "test_targets": 15,
+      "train_groups": 16,
+      "test_groups": 5,
+      "overlap_groups": 0
+    }
+  }
+}

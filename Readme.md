@@ -8,7 +8,6 @@ This repository is for **reproducing the experiments**.
 The experiments are set up in a containerized environment. This repository provides the necessary scripts and data to build the Docker-based container environment. Given a set of contracts, we divide them into groups. Each group consists of Solidity files and a csv file listing the information of the contracts in the Solidity files. A contract group is assigned to a Docker container, in which the contracts are evaluated. 
 
 
-
 ### Requirements
       Ubuntu 20.04
       Docker
@@ -50,6 +49,9 @@ Run the experiment scripts below and check results in the directory: your_projec
 ```shell
 ./scripts/launch_25_exp_sGuard_rl.sh
 
-
 ```
 
+
+## RQ3: Controlled Offline Evaluation
+The revised manuscript includes a controlled offline evaluation of learning strategies, component ablations, proposal-ratio sensitivity, and sequence-ranking methods.
+The RQ3 artifact provides the implementation, experimental configurations, trained models, evaluation records, and reproduction instructions for the results reported in Section 5.6.

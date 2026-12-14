@@ -1,0 +1,21 @@
+{
+  "train_seconds": 0.0,
+  "train_steps": 0,
+  "evaluation_seconds": 0.016586952999659843,
+  "split": "group",
+  "config": {
+    "name": "GraphRule-50",
+    "method": "rule",
+    "graph": 0.5,
+    "oracle": 0.5,
+    "penalty": 0.5,
+    "strict": false,
+    "force": true
+  },
+  "seed": 22,
+  "train_contracts": 22,
+  "test_contracts": 6,
+  "test_targets": 15,
+  "episodes_per_target": 20,
+  "train_updates": 64
+}

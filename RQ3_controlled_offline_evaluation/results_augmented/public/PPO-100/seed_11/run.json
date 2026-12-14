@@ -1,0 +1,31 @@
+{
+  "train_seconds": 5.1974978599996575,
+  "train_steps": 65536,
+  "train_completed_episodes": 11546,
+  "train_total_reward": 29562.000000014003,
+  "expert_labels": 0,
+  "expert_accepts": 0,
+  "last_loss": 1.151474952697754,
+  "train_oracle": 28630,
+  "train_graph": 27081,
+  "train_forced": 7855,
+  "train_fallback": 1986,
+  "evaluation_seconds": 0.16759352300005048,
+  "split": "public",
+  "config": {
+    "name": "PPO-100",
+    "method": "ppo",
+    "graph": 1,
+    "oracle": 0.5,
+    "penalty": 0.5,
+    "strict": false,
+    "force": true
+  },
+  "graph_kind": "augmented",
+  "seed": 11,
+  "train_contracts": 20,
+  "test_contracts": 8,
+  "test_targets": 15,
+  "episodes_per_target": 20,
+  "train_updates": 64
+}

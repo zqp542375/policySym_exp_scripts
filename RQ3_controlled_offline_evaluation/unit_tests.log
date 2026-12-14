@@ -1,0 +1,11 @@
+test_data_integrity (__main__.StudyTests.test_data_integrity) ... ok
+test_proposal_budget_and_sources (__main__.StudyTests.test_proposal_budget_and_sources) ... ok
+test_ranking (__main__.StudyTests.test_ranking) ... ok
+test_rewards_and_expert (__main__.StudyTests.test_rewards_and_expert) ... ok
+test_split (__main__.StudyTests.test_split) ... ok
+test_test_oracle_is_not_generation_input (__main__.StudyTests.test_test_oracle_is_not_generation_input) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.226s
+
+OK

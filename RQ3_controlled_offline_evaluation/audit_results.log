@@ -1,0 +1,4 @@
+results verified 84 runs, {'steps': 1081344, 'episodes': 25200, 'ranking_rows': 7560, 'models': 66}
+results_65536 verified 84 runs, {'steps': 4325376, 'episodes': 25200, 'ranking_rows': 7560, 'models': 66}
+results_augmented verified 84 runs, {'steps': 4325376, 'episodes': 25200, 'ranking_rows': 7560, 'models': 66}
+TOTAL {'steps': 9732096, 'episodes': 75600, 'ranking_rows': 22680, 'models': 198}

@@ -1,0 +1,30 @@
+{
+  "train_seconds": 6.782213085999956,
+  "train_steps": 65536,
+  "train_completed_episodes": 9300,
+  "train_total_reward": 18014.10000000341,
+  "expert_labels": 0,
+  "expert_accepts": 0,
+  "last_loss": 1.1160520315170288,
+  "train_random": 30238,
+  "train_graph": 28995,
+  "train_forced": 5278,
+  "train_fallback": 1041,
+  "evaluation_seconds": 0.6150917790000676,
+  "split": "group",
+  "config": {
+    "name": "PPO-no-oracle-proposal",
+    "method": "ppo",
+    "graph": 0.5,
+    "oracle": 0,
+    "penalty": 0.5,
+    "strict": false,
+    "force": true
+  },
+  "seed": 11,
+  "train_contracts": 22,
+  "test_contracts": 6,
+  "test_targets": 15,
+  "episodes_per_target": 20,
+  "train_updates": 64
+}
